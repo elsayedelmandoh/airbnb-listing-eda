@@ -5,6 +5,7 @@ An exploratory data analysis (EDA) project analyzing Airbnb listings data for Am
 ## Table of Contents
 
 - [Project Overview](#project-overview)
+- [Kaggle Notebook](#kaggle-notebook)
 - [Data Collection](#data-collection)
 - [Data Preprocessing](#data-preprocessing)
 - [Exploratory Data Analysis](#exploratory-data-analysis)
@@ -31,6 +32,10 @@ The dataset used for this analysis was obtained from [Airbnb](http://insideairbn
 - Basic statistical summaries were calculated for numeric variables.
 - Visualization techniques were employed to understand the distribution of key variables.
 - Categorical variables were analyzed to uncover insights into room types, neighborhoods, and more.
+
+## Kaggle Notebook
+
+Kaggle notebook: [amsterdam-airbnb-price-eda](https://www.kaggle.com/code/elsayedelmandoh/amsterdam-airbnb-price-eda) - the descriptive numbers recomputed and a random-forest price model with a held-out split, in a fresh Kaggle run.
 
 ## Conclusion
 
